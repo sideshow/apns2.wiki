@@ -11,7 +11,7 @@ These are not true benchmarks, but rather *quick* tests to give an idea under di
 | us-west-1  | m3.medium  | 1 | 3.75 gb | Moderate | 4,023 p/sec |
 | us-west-1  | m4.xlarge  | 4 | 16 gb | High | 21,413 p/sec |
 | us-west-1  | m4.4xlarge | 16 | 64 gb | High | 64,516 p/sec |
-
+| us-west-1  | m4.16xlarge | 64 | 256 gb | 20 Gigabit | 105,263 p/sec |
 
 ## Notes
 - Tests were run Using Go `1.8.1` and [APNS/2 v0.10]( https://github.com/sideshow/apns2/releases/tag/v0.10)
